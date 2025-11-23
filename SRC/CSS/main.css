@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background-color: #f5f6fa;
+  max-width: 1280px;
+  margin: 0 auto;
+  color: black;
+}
+
+header {
+  background: cyan;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+  min-height: 150px;
+  border-bottom: 4px solid magenta;
+}
+
+.titulo_1 {
+  background: magenta;
+  padding: 10px 20px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.5rem;
+  color: black;
+}
+
+.titulo_2 {
+  background: magenta;
+  padding: 10px 20px;
+}
+
+.titulo_2 ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.titulo_2 a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.3s ease;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.titulo_2 a:hover {
+  color: white;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  background-color: cyan;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+.intro {
+  background-color: magenta;
+  flex: 1 1 500px;
+  padding: 40px;
+  font-family: 'Courier New', Courier, monospace;
+  color: #2f3640;
+  line-height: 1.5;
+}
+
+.intro span {
+  color: cyan;
+}
+
+.intro button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  color: cyan;
+  background-color: magenta;
+  border: 2px solid cyan;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.intro button:hover {
+  background-color: cyan;
+  color: magenta;
+}
+
+.foto img {
+  width: 500px;
+  max-width: 500px;
+  height: auto;
+}
+
+.paneles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: cyan;
+  gap: 20px;
+  padding: 30px 10px;
+}
+
+.panel {
+  width: 100%;
+  max-width: 400px;
+  height: 250px;
+  background-color: magenta;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2f3640;
+  font-weight: bold;
+}
+
+.intermedio {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  background-color: cyan;
+  padding: 60px 20px;
+}
+
+.formulario {
+  width: 100%;
+  max-width: 450px;
+  background-color: magenta;
+  padding: 30px;
+}
+
+.texto-formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.texto-formulario label {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  color: #2f3640;
+}
+
+.texto-formulario input,
+.texto-formulario textarea {
+  padding: 10px;
+  border: 2px solid cyan;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.texto-formulario button {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: cyan;
+  color: magenta;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.texto-formulario button:hover {
+  background-color: #00bcd4;
+}
+
+.mapa {
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.pie {
+  background-color: cyan;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  border-top: 4px solid magenta;
+}
+
+.pata {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1200px;
+  gap: 60px;
+  padding: 30px 0;
+}
+
+.redes-sociales {
+  text-align: center;
+  flex: 1 1 250px;
+}
+
+.redes-sociales img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  transition: transform 0.3s ease;
+}
+
+.redes-sociales img:hover {
+  transform: scale(1.15);
+}
+
+.foto {
+  flex: 1 1 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto img {
+  width: 220px;
+  height: auto;
+  border-radius: 12px;
+}
+
+.contactos {
+  flex: 1 1 250px;
+  background-color: magenta;
+  padding: 25px;
+  text-align: center;
+  color: #2f3640;
+  font-family: 'Courier New', Courier, monospace;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+.contactos ul {
+  list-style: none;
+}
+
+.contactos li {
+  margin-bottom: 10px;
+}
+
+.reservado {
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.95rem;
+  color: #333;
+}

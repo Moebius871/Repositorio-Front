@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+
+    <link rel="stylesheet" href="./src/css/main.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="titulo_1">
+            <h1>Jhair Espindola</h1>
+        </div>
+        <nav class="titulo_2">
+            <ul>
+                <li><a href="#">Portada</a></li>
+                <li><a href="#">Portafolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p>
+                ¡Hola! <span>ヾ(´･ω･｀)</span> Soy Jhair, también conocido como MoEbius (o Shisho para los amigos 😄).  
+                Soy estudiante del curso Fullstack y me gusta el anime, además de jugar o traducir videojuegos <span>(─‿‿─)</span>.
+            </p>
+            <button>¿Quieres saber más?</button>
+        </section>
+
+        <section class="foto">
+            <img class="foto_mija" src="./Asset/1.png">
+        </section>
+    </main>
+
+    <section class="paneles">
+        <div class="panel">Panel 1</div>
+        <div class="panel">Panel 2</div>
+        <div class="panel">Panel 3</div>
+    </section>
+
+    <section class="intermedio">
+        <div class="formulario">
+            <form class="texto-formulario">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" type="text" placeholder="Pon tu nombre aqui porfa" />
+
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" type="email" placeholder="Pon tu correo aqui xfis" />
+
+                <label for="asunto">Asunto</label>
+                <textarea id="asunto" placeholder="Escribe tu mensaje aquí..."></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <div class="mapa">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1410.612187608298!2d-78.44040927711916!3d-0.0864959185023642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d58f247dd9c169%3A0x129a8aa02fae5ef6!2sCarlos%20Mantilla%20%26%20Jos%C3%A9%20R.%20Andrade%20San%2C%20170204%20Quito!5e0!3m2!1ses-419!2sec!4v1762101286847!5m2!1ses-419!2sec"
+                width="400" 
+                height="300" 
+                style="border:0;" 
+                allowfullscreen 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="pie">
+        <section class="pata">
+            <div class="redes-sociales">
+                <a href="https://github.com/Moebius871" target="_blank" rel="noopener noreferrer">
+                    <img class="icono" src="./Asset/Icono.png" alt="GitHub">
+                </a>
+            </div>
+
+            <div class="foto">
+                <img class="otra-hija" src="./Asset/2.png" alt="Ilustración adicional">
+            </div>
+
+            <div class="contactos">
+                <ul>
+                    <li>Información</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="reservado">
+            <p>© 2025 Jhair Espindola — Todos los derechos reservados.</p>
+        </section>
+    </footer>
+</body>
+</html>
